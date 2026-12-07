@@ -56,6 +56,7 @@ Discussion
 ### Blogs
 
 - [Proving Simplicity's Jets with AI](https://blog.blockstream.com/proving-simplicity-jets-with-ai)
+- [Glacier Protocol](https://glacierprotocol.org)
 
 ### [bitcoin-dev](https://groups.google.com/g/bitcoindev)
 
