@@ -47,6 +47,7 @@
 &lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https://delvingbitcoin.org/t/how-much-btc-sits-behind-keys-or-scripts-already-on-chain-block-975-019/3088&quot;&gt;How much BTC sits behind keys or scripts already on chain (block 975,019)&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https://presidiobtc.github.io/bitcoin-quantum/#quantum-migration-timeline-methodology&quot;&gt;PB: Bitcoin&#39;s quantum migration time estimates&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https://x.com/nic_carter/status/2128921915037294766&quot;&gt;Nic Carter estimates on cost and time to run n^(1/3) algorithm to compute discrete logarithms&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338&quot;&gt;Design for a Bitcoin cryptography upgrade&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https://x.com/callebtc/status/2129372502728008176&quot;&gt;Calle: libsecp384k1&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https://x.com/roasbeef/status/2129385299277119583&quot;&gt;Roasbeef: Keeping the Hybrid Dream Alive w/ a Bigger Curve for Bitcoin&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https://lclhost.org/blog/naest/&quot;&gt;Introducing NAEST&lt;/a&gt;&lt;/li&gt;
@@ -88,6 +89,8 @@
 &lt;h2 id=&quot;cves-and-research&quot;&gt;CVEs and Research&lt;/h2&gt;
 &lt;h3 id=&quot;infosec&quot;&gt;InfoSec&lt;/h3&gt;
 &lt;ul&gt;
+&lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https://x.com/Ledger/status/2131432810787283039&quot;&gt;Ledger X advisory on affected Taproot accounts&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https://x.com/pmo_us/status/2131207171039953210&quot;&gt;Technical breakdown of Ledger Taproot nonces (CX_RND_TRNG vs. BIP-340)&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https://bitcoincore.org/en/2026/11/10/disclose-cve-2025-62859/&quot;&gt;CVE-2025-62859 - Block processing stall via witness malleation&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https://bitcoincore.org/en/2026/11/10/disclose-cve-2025-62860/&quot;&gt;CVE-2025-62860 - Inbound Tor connections wrongly receive -whitelist permissions&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https://bitcoincore.org/en/2026/11/10/disclose-cve-2025-62861/&quot;&gt;CVE-2025-62861 - Block template creation halted by TRUC sibling eviction during reorg&lt;/a&gt;&lt;/li&gt;
