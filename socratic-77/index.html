@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<!-- The Times 03/Jan/2009 Chancellor on brink of second bailout for banks -->
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>
+      SF Bitcoin Devs | Socratic Seminar 77
+    </title>
+    <meta name="description" content="Website for the San Francisco Bitcoin Developer Meetup.">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="author" content="SF Bitcoin Devs">
+    <link rel="alternate" type="application/atom+xml" title="Atom Feed" href="/feed.xml">
+    <link href="/index.css" rel="stylesheet" type="text/css">
+        
+    <style>
+      header {
+        text-align: center;
+      }
+
+      h1 {
+        font-size: 1.75rem; /* Adjust the font size as needed */
+      }
+
+      nav a {
+        display: inline-block; /* Allow links to wrap to the next line as a whole */
+        margin-right: 10px; /* Add some spacing between links */
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1><a href="/">SF Bitcoin Devs</a></h1>
+      <nav>
+        <a href="https://www.meetup.com/SF-Bitcoin-Devs/" target="_blank">Meetup</a>
+        <a href="https://twitter.com/sfbitcoindevs" target="_blank">Twitter</a>
+        <a href="https://github.com/sfbitcoindevs/sfbitcoindevs" target="_blank">GitHub</a>
+        <a href="/feed.xml">RSS</a>
+        <a href="https://sflightningdevs.org" target="_blank">LitDevs</a>
+      </nav>
+    </header>
+    <hr>
+    <article>
+      
+<h1>Socratic Seminar 77</h1>
+<p><strong>2026-12-12</strong></p>
+<h2 id="housekeeping">Housekeeping</h2>
+<ul>
+<li>This meetup is generously sponsored by <a rel="external" href="https://www.presidiobitcoin.org/">Presidio Bitcoin</a>, <a rel="external" href="https://pubkey.bar/">Pubkey</a>, and <a rel="external" href="https://bitnomial.com">Bitnomial</a>.</li>
+<li>Questions are encouraged, including basic ones!</li>
+<li>Socratic Seminars are held under the <a rel="external" href="https://www.chathamhouse.org/about-us/chatham-house-rule">Chatham House Rule</a>: share the information you receive, but do not reveal the identity of who said it.</li>
+<li>For the privacy of other attendees, please refrain from taking photographs of other people without their permission.</li>
+<li>Socratic seminars are best when the moderator can let the conversation flow, so try to keep things concrete and focused.</li>
+<li>The reading list covers Nov 2nd to Dec 6th.</li>
+</ul>
+<h2 id="chain-weather-report">Chain Weather Report</h2>
+<ul>
+<li><a rel="external" href="https://dashboard.clarkmoody.com/">Clark Moody Dashboard</a></li>
+<li><a rel="external" href="https://mempool.space/graphs/mempool#1m">Mempool</a></li>
+<li><a rel="external" href="https://mempool.space/graphs/mining/hashrate-difficulty#1y">Hashrate &amp; Difficulty</a></li>
+<li><a rel="external" href="https://mempool.space/graphs/mining/block-fee-rates#1m">Block Fee Rates</a></li>
+<li><a rel="external" href="https://mempool.space/graphs/mining/block-rewards#1m">Block Rewards 1m</a></li>
+<li><a rel="external" href="https://mainnet.observer/charts/utxoset-spend-age/">UTXO Spend Age</a></li>
+</ul>
+<h2 id="discussion">Discussion</h2>
+<h3 id="news-tweets-misc">News, Tweets &amp; Misc</h3>
+<ul>
+<li><a rel="external" href="https://bosschallenge.xyz/">BOSS Challenge 2027</a></li>
+<li><a rel="external" href="https://x.com/bitschmidty/status/2123828842993213912">How out of date is the Bitcoin network?</a></li>
+<li><a rel="external" href="https://braiins.com/blog/bitcoin-hashrate-hijacking-unencrypted-stratum-v1">SECURITY ALERT: Bitcoin Hashrate Hijacking Detected on Stratum V1</a></li>
+<li><a rel="external" href="https://x.com/MARAFoundation_/status/2120520367500308580">MARA has mined its first Stratum V2 block</a></li>
+<li><a rel="external" href="https://x.com/FoundryServices/status/2121279504475709625">Foundry has mined its first Stratum V2 block</a></li>
+</ul>
+<h3 id="ai-quantum">AI &amp; Quantum</h3>
+<ul>
+<li><a rel="external" href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/">NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems</a></li>
+<li><a rel="external" href="https://openai.com/index/joint-statement-recent-advances-cryptography/">Joint statement from OpenAI and Anthropic on recent advances in cryptography</a></li>
+<li><a rel="external" href="https://delvingbitcoin.org/t/joint-statement-on-post-quantum-signature-prioritization/3166">Joint statement from Bitcoin developers on post-quantum signature prioritization</a></li>
+<li><a rel="external" href="https://delvingbitcoin.org/t/how-much-btc-sits-behind-keys-or-scripts-already-on-chain-block-975-019/3088">How much BTC sits behind keys or scripts already on chain (block 975,019)</a></li>
+<li><a rel="external" href="https://presidiobtc.github.io/bitcoin-quantum/#quantum-migration-timeline-methodology">PB: Bitcoin's quantum migration time estimates</a></li>
+<li><a rel="external" href="https://x.com/nic_carter/status/2128921915037294766">Nic Carter estimates on cost and time to run n^(1/3) algorithm to compute discrete logarithms</a></li>
+<li><a rel="external" href="https://x.com/callebtc/status/2129372502728008176">Calle: libsecp384k1</a></li>
+<li><a rel="external" href="https://x.com/roasbeef/status/2129385299277119583">Roasbeef: Keeping the Hybrid Dream Alive w/ a Bigger Curve for Bitcoin</a></li>
+<li><a rel="external" href="https://lclhost.org/blog/naest/">Introducing NAEST</a></li>
+<li><a rel="external" href="https://cirg.org/statements/1/">CIRG: Initial Assessment of Anthropic’s Findings on Lattice Cryptography</a></li>
+<li><a rel="external" href="https://research.projecteleven.com/articles/raising-sphincs-lifetime-budgets">Raising SPHINCS-like lifetime budgets on constrained hardware</a></li>
+<li><a rel="external" href="https://blog.blockstream.com/shrincspl-us-challenge">shrincspl-us challenge</a></li>
+<li><a rel="external" href="https://www.fireblocks.com/blog/post-quantum-bitcoin-pqb-launch">Fireblocks post-quantum bitcoin</a></li>
+<li><a rel="external" href="https://delvingbitcoin.org/t/post-quantum-recovery-framework/3099">Post Quantum Recovery Framework</a></li>
+<li><a rel="external" href="https://delvingbitcoin.org/t/handling-pq-signatures-on-the-stack/3128">Handling PQ signatures on the stack</a></li>
+<li><a rel="external" href="https://delvingbitcoin.org/t/separate-leaf-types-for-ecc-and-pqc-scripts/3288">Separate leaf types for ECC and PQC scripts</a></li>
+</ul>
+<h3 id="blogs">Blogs</h3>
+<ul>
+<li><a rel="external" href="https://blog.blockstream.com/proving-simplicity-jets-with-ai">Proving Simplicity's Jets with AI</a></li>
+<li><a rel="external" href="https://glacierprotocol.org">Glacier Protocol</a></li>
+</ul>
+<h3 id="bitcoin-dev"><a rel="external" href="https://groups.google.com/g/bitcoindev">bitcoin-dev</a></h3>
+<ul>
+<li><a rel="external" href="https://groups.google.com/g/bitcoindev/c/DmFiHeo-xRw/m/YI3cpl5vAQAJ">Testnet 5 launch</a></li>
+<li><a rel="external" href="https://groups.google.com/g/bitcoindev/c/zCmHEGbCADQ/m/0nXgyto-AQAJ">Discussion on refreshing BIP editors</a></li>
+<li><a rel="external" href="https://groups.google.com/g/bitcoindev/c/wTUXHpzpV60">[Proposal] Tapleaf 0xc2: An overview of the Great Script Restoration (GSR)</a></li>
+<li><a rel="external" href="https://groups.google.com/g/bitcoindev/c/ARMwWdWcz9A">Quantum Landmines and Vulnerable Coin Auctions</a></li>
+</ul>
+<h3 id="delving-bitcoin"><a rel="external" href="https://delvingbitcoin.org/">Delving Bitcoin</a></h3>
+<ul>
+<li><a rel="external" href="https://delvingbitcoin.org/t/stats-on-compact-block-reconstructions/1052/63">Update to Stats on Compact Block Reconstruction</a></li>
+<li><a rel="external" href="https://delvingbitcoin.org/t/decentralized-coinbase-payout-protocols-dcpp-a-framework-for-discussion/3060">Decentralized Coinbase Payout Protocols (DCPP): A Framework for Discussion</a></li>
+<li><a rel="external" href="https://delvingbitcoin.org/t/silent-payments-for-electrum/3078">Silent Payments for Electrum</a></li>
+<li><a rel="external" href="https://delvingbitcoin.org/t/a-stark-proof-of-bitcoins-utxo-set-at-block-972-500-with-circuits-proven-in-lean/3070">A STARK proof of Bitcoin’s UTXO set at block 972,500, with circuits proven in Lean</a></li>
+<li><a rel="external" href="https://delvingbitcoin.org/t/exploiting-wallet-rebroadcast-to-link-addresses-to-node-ips-and-more/3123">Exploiting Wallet Rebroadcast to Link Addresses to Node IPs and More</a></li>
+<li><a rel="external" href="https://delvingbitcoin.org/t/eltoo-state-chain-on-signet-third-time-templatehash-csfs-internalkey/3012">Eltoo state chain on signet, third time: TEMPLATEHASH + CSFS + INTERNALKEY</a></li>
+</ul>
+<h3 id="bnoc"><a rel="external" href="https://bnoc.xyz/">BNOC</a></h3>
+<ul>
+<li><a rel="external" href="https://bnoc.xyz/t/overview-of-p2p-message-deserialization-failures-in-bitcoin-core/216">Overview of P2P message deserialization failures in Bitcoin Core</a></li>
+<li><a rel="external" href="https://bnoc.xyz/t/peers-census-and-analysis-mapping-infrastructure-and-vulnerabilities-exposure/213">Peers Census and Analysis: Mapping, Infrastructure, and Vulnerabilities Exposure</a></li>
+<li><a rel="external" href="https://bnoc.xyz/t/bitcoin-nodes-os-by-as-and-node-version/232">Bitcoin nodes OS by AS and node version</a></li>
+</ul>
+<h2 id="cves-and-research">CVEs and Research</h2>
+<h3 id="infosec">InfoSec</h3>
+<ul>
+<li><a rel="external" href="https://bitcoincore.org/en/2026/11/10/disclose-cve-2025-62859/">CVE-2025-62859 - Block processing stall via witness malleation</a></li>
+<li><a rel="external" href="https://bitcoincore.org/en/2026/11/10/disclose-cve-2025-62860/">CVE-2025-62860 - Inbound Tor connections wrongly receive -whitelist permissions</a></li>
+<li><a rel="external" href="https://bitcoincore.org/en/2026/11/10/disclose-cve-2025-62861/">CVE-2025-62861 - Block template creation halted by TRUC sibling eviction during reorg</a></li>
+<li><a rel="external" href="https://bitcoincore.org/en/2026/11/20/disclose-orphan-inv-stall/">CVE-2026-117348 - Node stall through duplicate orphan announcements</a></li>
+<li><a rel="external" href="https://delvingbitcoin.org/t/disclosure-memory-exhaustion-dos-in-eclair-0-14-0/3057">Disclosure: Memory-exhaustion DoS in Eclair 0.14.0</a></li>
+<li><a rel="external" href="https://delvingbitcoin.org/t/disclosure-dos-vulnerability-fixed-in-core-lightning-v26-06-8/3072">Disclosure: DoS vulnerability fixed in Core Lightning v26.06.8</a></li>
+</ul>
+<h3 id="research">Research</h3>
+<ul>
+<li><a rel="external" href="https://eprint.iacr.org/2026/3124">Witness Encryption from Merkle Puzzles</a></li>
+<li><a rel="external" href="https://eprint.iacr.org/2026/2971">Praxis: Practical Witness Encryption for NP</a></li>
+<li><a rel="external" href="https://eprint.iacr.org/2026/2173">Switch Commitments by Coincidence: Confidential Transactions Were Quantum-Upgradable All Along</a></li>
+<li><a rel="external" href="https://arxiv.org/abs/2611.10403">QUASI: Post-Quantum Quorum Attestation of Pre-Validated Statements</a></li>
+</ul>
+<h2 id="improvement-proposals">Improvement Proposals</h2>
+<h3 id="bips"><a rel="external" href="https://github.com/bitcoin/bips/">BIPs</a></h3>
+<ul>
+<li><a rel="external" href="https://github.com/bitcoin/bips/pull/2301">BIP 333: BIP324 One-Byte Message Type ID Alias Assignment</a></li>
+<li><a rel="external" href="https://github.com/bitcoin/bips/pull/2205">BIP 458: Half-Aggregation of BIP 340 Signatures</a></li>
+<li><a rel="external" href="https://github.com/bitcoin/bips/pull/2210">BIP 459: DahLIAS fully aggregated signatures for secp256k1</a></li>
+<li><a rel="external" href="https://github.com/bitcoin/bips/pull/2212">BIP 460: CISA for Taproot Key Path Spends</a></li>
+<li><a rel="external" href="https://groups.google.com/g/bitcoindev/c/cB37_jChkEI/m/3paRGQ_IBgAJ">BIP Drafts: anti-exfil signing for BIP340 and ECDSA, with PSBT fields</a></li>
+</ul>
+<h2 id="noteworthy-prs">Noteworthy PRs</h2>
+<h3 id="bitcoin-core"><a rel="external" href="https://github.com/bitcoin/bitcoin">Bitcoin Core</a></h3>
+<ul>
+<li><a rel="external" href="https://github.com/bitcoin/bitcoin/pull/36895">Keep witness stacks in serialized form in CScriptWitnes</a></li>
+<li><a rel="external" href="https://github.com/bitcoin/bitcoin/pull/36539">gui: Use PSBT v0</a></li>
+<li><a rel="external" href="https://github.com/bitcoin/bitcoin/pull/36142">net: validate Tor onion service replies and cached keys</a></li>
+<li><a rel="external" href="https://github.com/bitcoin/bitcoin/pull/36757">net: ignore privacy network peer's view of our address</a></li>
+<li><a rel="external" href="https://github.com/bitcoin/bitcoin/pull/35714">validation: return block-file flush errors</a></li>
+<li><a rel="external" href="https://github.com/bitcoin/bitcoin/pull/35492">wallet: fail dump on incomplete writes</a></li>
+<li><a rel="external" href="https://github.com/bitcoin/bitcoin/pull/36387">wallet: rpc: Deprecate encryptwallet RPC for encrypting existing wallets</a></li>
+</ul>
+<h3 id="ldk"><a rel="external" href="https://git.rust-bitcoin.org/lightningdevkit/rust-lightning">ldk</a></h3>
+<ul>
+<li><a rel="external" href="https://git.rust-bitcoin.org/lightningdevkit/rust-lightning/pulls/5089">Give keyed-anchor commitments a chance to confirm when funding fails</a></li>
+<li><a rel="external" href="https://git.rust-bitcoin.org/lightningdevkit/rust-lightning/pulls/5507">Re-sign closing transactions when the peer changes the output set</a></li>
+<li><a rel="external" href="https://git.rust-bitcoin.org/lightningdevkit/rust-lightning/pulls/5532">Drop accepted closing_signed state on peer disconnection</a></li>
+</ul>
+<h3 id="lnd"><a rel="external" href="https://github.com/lightningnetwork/lnd/">lnd</a></h3>
+<ul>
+<li><a rel="external" href="https://github.com/lightningnetwork/lnd/pull/11340">bolt12handler: add the invoice request handler behind a protocol flag</a></li>
+<li><a rel="external" href="https://github.com/lightningnetwork/lnd/pull/11374">bolt12handler+devrpc: dispatch invoice requests and add CreateOffer</a></li>
+<li><a rel="external" href="https://github.com/lightningnetwork/lnd/pull/11456">build: disable MPTCP listeners by default</a></li>
+<li><a rel="external" href="https://github.com/lightningnetwork/lnd/pull/11492">contractcourt: recover settled AMP HTLCs on-chain</a></li>
+<li><a rel="external" href="https://github.com/lightningnetwork/lnd/pull/11413">htlcswitch: avoid per-row queries when pruning network result store</a></li>
+</ul>
+<h3 id="rust-bitcoin"><a rel="external" href="https://github.com/rust-bitcoin/rust-bitcoin">rust-bitcoin</a></h3>
+<ul>
+<li><a rel="external" href="https://github.com/rust-bitcoin/rust-bitcoin/pull/7067">Add annex and codeseparator position to taproot sighash methods</a></li>
+<li><a rel="external" href="https://github.com/rust-bitcoin/rust-bitcoin/pull/7160">Support Testnet5 (BIP95) network</a></li>
+</ul>
+<h3 id="releases">Releases</h3>
+<ul>
+<li><a rel="external" href="https://github.com/bitcoin/bitcoin/blob/master/doc/release-notes/release-notes-31.3.md">Bitcoin Core 31.3</a></li>
+<li><a rel="external" href="https://github.com/bitcoin/bitcoin/blob/master/doc/release-notes/release-notes-30.5.md">Bitcoin Core 30.5</a></li>
+<li><a rel="external" href="https://github.com/breez/spark-sdk/releases/tag/0.28.0">Breez SDK 0.28.0</a></li>
+</ul>
+
+
+    </article>
+    <hr>
+    <footer>
+      <span>
+      </span>
+    </footer>
+  </body>
+</html>
