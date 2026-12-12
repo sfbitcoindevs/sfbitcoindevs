@@ -42,6 +42,7 @@ Discussion
 - [How much BTC sits behind keys or scripts already on chain (block 975,019)](https://delvingbitcoin.org/t/how-much-btc-sits-behind-keys-or-scripts-already-on-chain-block-975-019/3088)
 - [PB: Bitcoin's quantum migration time estimates](https://presidiobtc.github.io/bitcoin-quantum/#quantum-migration-timeline-methodology)
 - [Nic Carter estimates on cost and time to run n^(1/3) algorithm to compute discrete logarithms](https://x.com/nic_carter/status/2128921915037294766)
+- [Design for a Bitcoin cryptography upgrade](https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338)
 - [Calle: libsecp384k1](https://x.com/callebtc/status/2129372502728008176)
 - [Roasbeef: Keeping the Hybrid Dream Alive w/ a Bigger Curve for Bitcoin](https://x.com/roasbeef/status/2129385299277119583)
 - [Introducing NAEST](https://lclhost.org/blog/naest/)
@@ -85,6 +86,8 @@ CVEs and Research
 
 ### InfoSec
 
+- [Ledger X advisory on affected Taproot accounts](https://x.com/Ledger/status/2131432810787283039)
+- [Technical breakdown of Ledger Taproot nonces (CX_RND_TRNG vs. BIP-340)](https://x.com/pmo_us/status/2131207171039953210)
 - [CVE-2025-62859 - Block processing stall via witness malleation](https://bitcoincore.org/en/2026/11/10/disclose-cve-2025-62859/)
 - [CVE-2025-62860 - Inbound Tor connections wrongly receive -whitelist permissions](https://bitcoincore.org/en/2026/11/10/disclose-cve-2025-62860/)
 - [CVE-2025-62861 - Block template creation halted by TRUC sibling eviction during reorg](https://bitcoincore.org/en/2026/11/10/disclose-cve-2025-62861/)
